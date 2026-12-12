@@ -49,9 +49,9 @@
       },
       "FSharp.Core": {
         "type": "Direct",
-        "requested": "[10.1.302, )",
-        "resolved": "10.1.302",
-        "contentHash": "bN7XMQrAQg1dyHScJ7FcsznERBkvm74LtIo1O6C5mUzgbDqSwNbDpb3+nBGaJAjDmtC/suK5Vx5pFysKY6Hm+Q=="
+        "requested": "[11.0.102, )",
+        "resolved": "11.0.102",
+        "contentHash": "T0WYRXtirSaDE0tPlU7cH6jNVKNaXSJ95IN7UnM0kgDd18MG8BULZgFSAfxY+se0Dmq+kgY9eTMXQ4OyhbDNHw=="
       },
       "Fable.Browser.Blob": {
         "type": "Transitive",
